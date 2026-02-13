@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:goldey/core/network/dio_helper.dart';
 import 'package:goldey/core/routing/app_router.dart';
 import 'package:goldey/core/routing/routes.dart';
 
-void main() {
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await DioHelper.init();
+
   runApp(const MyApp());
 }
 
